@@ -1,0 +1,28 @@
+-- Seeder: ordenes_seeder (13 registros)
+-- Base: shopbot_db
+SET FOREIGN_KEY_CHECKS=0;
+SET NAMES utf8mb4;
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!50503 SET NAMES utf8mb4 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+
+INSERT INTO `ordenes` (`id`, `numeroOrden`, `sessionId`, `nombreCliente`, `telefonoCliente`, `direccionEnvio`, `total`, `estado`, `createdAt`, `updatedAt`) VALUES (1,'ORD-399862-1A92A8','sesion-test-checkout-int-999','María González','5551234567','Calle de las Flores 456',6998,'COMPLETADO','2026-10-30 14:59:59','2026-10-30 14:59:59'),(2,'ORD-545478-F19E5A','sesion-test-checkout-int-999','María González','5551234567','Calle de las Flores 456',6998,'COMPLETADO','2026-10-30 15:02:25','2026-10-30 15:02:25'),(3,'ORD-381718-A48678','sesion-test-checkout-int-999','María González','5551234567','Calle de las Flores 456',6998,'COMPLETADO','2026-10-30 15:16:21','2026-10-30 15:16:21'),(4,'ORD-581042-B1B5D3','sesion-test-checkout-int-999','María González','5551234567','Calle de las Flores 456',6998,'COMPLETADO','2026-10-30 15:19:41','2026-10-30 15:19:41'),(5,'ORD-788668-987F07','sesion-test-checkout-int-999','María González','5551234567','Calle de las Flores 456',6998,'COMPLETADO','2026-10-30 15:23:08','2026-10-30 15:23:08'),(6,'ORD-256322-0E6B86','sesion-test-checkout-int-999','María González','5551234567','Calle de las Flores 456',6998,'COMPLETADO','2026-10-30 15:47:36','2026-10-30 15:47:36'),(7,'ORD-457693-3543E8','sesion-test-checkout-int-999','María González','5551234567','Calle de las Flores 456',6998,'COMPLETADO','2026-10-30 15:50:57','2026-10-30 15:50:57'),(8,'ORD-126720-78D90B','sesion-test-checkout-int-999','María González','5551234567','Calle de las Flores 456',6998,'COMPLETADO','2026-10-30 16:18:46','2026-10-30 16:18:46'),(9,'ORD-298666-C78B6A','sesion-test-checkout-int-999','María González','5551234567','Calle de las Flores 456',6998,'COMPLETADO','2026-10-30 16:21:38','2026-10-30 16:21:38'),(10,'ORD-877262-C8E328','sesion-test-checkout-int-999','María González','5551234567','Calle de las Flores 456',6998,'COMPLETADO','2026-10-30 16:31:17','2026-10-30 16:31:17'),(11,'ORD-236082-557E06','sesion-test-checkout-int-999','María González','5551234567','Calle de las Flores 456',6998,'COMPLETADO','2026-10-30 16:37:16','2026-10-30 16:37:16'),(12,'ORD-347293-3A85F4','sesion-test-checkout-int-999','María González','5551234567','Calle de las Flores 456',6998,'COMPLETADO','2026-10-30 16:55:47','2026-10-30 16:55:47'),(13,'ORD-502870-EF99A8','sesion-test-checkout-int-999','María González','5551234567','Calle de las Flores 456',6998,'COMPLETADO','2026-10-30 16:58:22','2026-10-30 16:58:22');
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+
+SET FOREIGN_KEY_CHECKS=1;
