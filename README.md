@@ -27,6 +27,17 @@
 |---|---|
 | ![Página de inicio de ShopBot con el héroe azul y el botón del chat](docs/screenshots/inicio.png) | ![Catálogo de ShopBot con filtros por categoría y tarjetas de producto](docs/screenshots/catalogo.png) |
 
+### 📱 Más capturas
+
+App real con API y base de datos MySQL/MariaDB en local, con el catálogo del seed. Las fotos remotas de los productos se sustituyeron por iconos ilustrativos. Pulsa una imagen para verla en grande.
+
+| | |
+|:---:|:---:|
+| <a href="docs/screenshots/chat-asistente.png"><img src="docs/screenshots/chat-asistente.png" alt="Chat de ShopBot con tres productos sugeridos y botones Add" width="420" /></a><br /><sub>Asistente con micro-tarjetas de productos</sub> | <a href="docs/screenshots/carrito.png"><img src="docs/screenshots/carrito.png" alt="Panel lateral del carrito con dos productos y total" width="420" /></a><br /><sub>Carrito lateral con el total</sub> |
+| <a href="docs/screenshots/detalle-producto.png"><img src="docs/screenshots/detalle-producto.png" alt="Ficha de un portátil con precio, stock y cantidad" width="420" /></a><br /><sub>Detalle de producto</sub> | <a href="docs/screenshots/ofertas.png"><img src="docs/screenshots/ofertas.png" alt="Página de ofertas con banner naranja" width="420" /></a><br /><sub>Ofertas</sub> |
+| <a href="docs/screenshots/checkout-envio.png"><img src="docs/screenshots/checkout-envio.png" alt="Checkout en el paso Envío con datos ficticios" width="420" /></a><br /><sub>Checkout, paso 1 de 3: envío</sub> | <a href="docs/screenshots/swagger.png"><img src="docs/screenshots/swagger.png" alt="Documentación Swagger con los grupos de la API" width="420" /></a><br /><sub>Documentación Swagger en `/api-docs`</sub> |
+| <a href="docs/screenshots/movil.png"><img src="docs/screenshots/movil.png" alt="Catálogo en pantalla de móvil" width="200" /></a><br /><sub>Catálogo en el móvil</sub> |  |
+
 ---
 
 ## ✨ Características y Capacidades
@@ -153,7 +164,7 @@ npm run dev:all
 
 ## 🧪 Pruebas Automatizadas y Cobertura
 
-El proyecto cuenta con una suite completa de 61 pruebas unitarias y de integración que se ejecutan sin colgar el event loop, alcanzando un 83.01% de cobertura de código (superando con holgura el 70% requerido):
+El proyecto cuenta con una suite completa de 61 pruebas unitarias y de integración que se ejecutan sin colgar el event loop, con un 83.01% de cobertura de código (superando con holgura el 70% requerido):
 
 ```bash
 # Ejecutar todas las suites de prueba (15 suites, 61 pruebas)
@@ -181,6 +192,15 @@ npm run test:coverage
 
 Una vez iniciado el servidor, accede a la documentación interactiva en:
 👉 **[http://localhost:3000/api-docs](http://localhost:3000/api-docs)**
+
+---
+
+## 🚧 Limitaciones conocidas
+
+Comprobado al ejecutar la app completa con base de datos:
+
+- **Hay intenciones mal clasificadas:** «ver catalogo» y «quiero ver laptops» se interpretaron como una despedida. «hola» y «agregar al carrito» sí responden bien.
+- **El modo oscuro está incompleto:** cambian la cabecera y los filtros, pero el fondo y las tarjetas siguen claros.
 
 ---
 
