@@ -1,6 +1,7 @@
 'use strict';
 
 const GeneradorRespuestasContextuales = require('../../servidor/dominios/asistente-chat/generadores/GeneradorRespuestasContextuales');
+const ServicioGestionProductos = require('../../servidor/dominios/productos/servicios/ServicioGestionProductos');
 const MensajesSistemaConversacional = require('../../servidor/constantes/MensajesSistemaConversacional');
 
 describe('GeneradorRespuestasContextuales (Pruebas Unitarias)', () => {
@@ -17,7 +18,7 @@ describe('GeneradorRespuestasContextuales (Pruebas Unitarias)', () => {
     beforeEach(() => {
         mockServicioProductos = {
             obtenerMuestraProductosChat: jest.fn().mockResolvedValue(productosFicticios),
-            buscarProductosPorTermino: jest.fn().mockImplementation((termino) => {
+            buscarProductosPorCoincidencia: jest.fn().mockImplementation((termino) => {
                 if (termino.includes('laptop')) {
                     return Promise.resolve([productosFicticios[0]]);
                 }
@@ -76,9 +77,20 @@ describe('GeneradorRespuestasContextuales (Pruebas Unitarias)', () => {
             { intencion: 'consulta_producto' },
             '¿Tienen laptop?'
         );
-        expect(mockServicioProductos.buscarProductosPorTermino).toHaveBeenCalledWith('laptop');
+        expect(mockServicioProductos.buscarProductosPorCoincidencia).toHaveBeenCalledWith('laptop');
         expect(respuesta.products.length).toBe(1);
         expect(respuesta.products[0].nombre).toBe('Laptop Gamer Ultra');
+    });
+
+    test('debe funcionar con el ServicioGestionProductos real, sin simular sus métodos', async () => {
+        const repositorio = { buscarPorTermino: jest.fn().mockResolvedValue([productosFicticios[0]]) };
+        const generadorReal = new GeneradorRespuestasContextuales(new ServicioGestionProductos(repositorio));
+        const respuesta = await generadorReal.generarRespuesta(
+            { intencion: 'consulta_producto' },
+            '¿Tienen laptop?'
+        );
+        expect(repositorio.buscarPorTermino).toHaveBeenCalledWith('laptop');
+        expect(respuesta.products).toHaveLength(1);
     });
 
     test('debe retornar muestra general si no hay término específico en consulta_producto', async () => {

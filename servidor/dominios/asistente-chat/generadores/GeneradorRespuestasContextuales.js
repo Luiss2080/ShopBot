@@ -78,7 +78,7 @@ class GeneradorRespuestasContextuales {
         const termino = this._extraerTerminoBusqueda(mensajeOriginal);
         let productos = [];
         if (termino && termino.length >= 2) {
-            productos = await this.servicioProductos.buscarProductosPorTermino(termino);
+            productos = await this.servicioProductos.buscarProductosPorCoincidencia(termino);
         }
         if (!productos || productos.length === 0) {
             productos = await this.servicioProductos.obtenerMuestraProductosChat(4);
@@ -94,7 +94,7 @@ class GeneradorRespuestasContextuales {
         const termino = this._extraerTerminoBusqueda(mensajeOriginal);
         let productosEncontrados = [];
         if (termino && termino.length >= 2) {
-            productosEncontrados = await this.servicioProductos.buscarProductosPorTermino(termino);
+            productosEncontrados = await this.servicioProductos.buscarProductosPorCoincidencia(termino);
         }
 
         if (productosEncontrados && productosEncontrados.length > 0) {
@@ -117,7 +117,7 @@ class GeneradorRespuestasContextuales {
         const termino = this._extraerTerminoBusqueda(mensajeOriginal);
         let productosSugeridos = [];
         if (termino && termino.length >= 2) {
-            productosSugeridos = await this.servicioProductos.buscarProductosPorTermino(termino);
+            productosSugeridos = await this.servicioProductos.buscarProductosPorCoincidencia(termino);
         }
 
         if (productosSugeridos && productosSugeridos.length > 0) {
